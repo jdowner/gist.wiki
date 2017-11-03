@@ -9,7 +9,7 @@ These are just notes to remind me how to upload gist to pypi.
     virtualenv /tmp/venv
     source /tmp/venv/bin/activate
 
-    # Installed additional packages
+    # Install additional packages
     pip install -U pip twine wheel requests[security]
 
     # Generate binary and source packages
