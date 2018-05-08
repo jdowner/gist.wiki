@@ -10,7 +10,7 @@ These are just notes to remind me how to upload gist to pypi.
     source /tmp/venv/bin/activate
 
     # Install additional packages
-    pip install -U pip twine wheel requests[security]
+    pip install -U pip twine wheel setuptools requests[security]
 
     # Generate binary and source packages
     python setup.py sdist bdist_wheel
